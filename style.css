@@ -202,8 +202,8 @@ body {
 
 /* ==================== HERO SECTION ==================== */
 .hero {
-    margin-top: 60px;
-    min-height: 100vh;
+    margin-top: 195px;
+    min-height: 60vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -211,6 +211,7 @@ body {
     overflow: hidden;
     background: linear-gradient(135deg, #faf5f5 0%, #f5f0f0 100%);
     padding: 40px 20px;
+    height: 350px;
 }
 
 .hero-background {
@@ -356,6 +357,7 @@ body {
     margin-top: 50px;
 }
 
+
 .service-card {
     background: var(--cor-branco);
     padding: 40px;
@@ -365,6 +367,8 @@ body {
     transition: var(--transicao);
     position: relative;
     overflow: hidden;
+   
+    
 }
 
 .service-card::before {
@@ -379,6 +383,7 @@ body {
     transform-origin: left;
     transition: var(--transicao);
 }
+
 
 .service-card:hover::before {
     transform: scaleX(1);
@@ -567,6 +572,17 @@ body {
     transform: translateX(5px);
 }
 
+.contato-container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.depoimento-card{
+    border-radius: 1px, #080808;
+    padding: 10px;
+}
+
 @media screen and (max-width: 768px){
     .container-nav {
         flex-wrap: wrap;  /* Quebra a linha */
@@ -579,13 +595,14 @@ body {
         margin-top: 0;
     }
 
+   
     .nav-menu{
         width: 100%;  /* Ocupa linha inteira */
         margin-top: 0;
         align-items: center;
         justify-content: center;
         gap: 20px;
-        flex-wrap: wrap;  /* Permite quebra de itens */
+        
     }
 
  
